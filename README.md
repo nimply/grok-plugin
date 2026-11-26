@@ -4,7 +4,7 @@ Manage your social media from Grok Build. This plugin connects Grok to [Nimply](
 
 What you can do once connected:
 
-- List connected social accounts (Facebook, Instagram, Threads, X, LinkedIn, TikTok, YouTube, Pinterest, Google Business Profile, Telegram) and see which need reconnecting.
+- List connected social accounts (Facebook, Instagram, Threads, X, LinkedIn, TikTok, YouTube, Pinterest, Telegram) and see which need reconnecting.
 - Create posts as drafts, queue them into each channel's next free posting slot, schedule them for a specific time, or publish now.
 - Use platform-specific options for YouTube, TikTok, Pinterest and LinkedIn.
 - Browse, edit, reschedule, unschedule or delete drafts and scheduled posts.
